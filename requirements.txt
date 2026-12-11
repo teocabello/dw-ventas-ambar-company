@@ -1,0 +1,9 @@
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.6.0
+seaborn>=0.12.2
+scipy>=1.10.0
+jupyter>=1.0.0
+ipykernel>=6.0.0
+# Opcional para conexión directa a SQL Server (MODO_CARGA = "SQL_SERVER"):
+# pyodbc>=5.0.0
